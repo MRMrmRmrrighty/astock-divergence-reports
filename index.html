@@ -301,10 +301,10 @@ footer { margin-top: 34px; color: var(--muted); font-size: 12.5px; text-align: c
         </div>
         <div class="digest">
           <div class="stats">
-            <div class="stat"><b>118</b><span>最新信号总数</span></div>
-            <div class="stat red"><b>13</b><span>A级推荐</span></div>
-            <div class="stat"><b>57.1</b><span>平均多因子评分</span></div>
-            <div class="stat"><b>66</b><span>连续A级 ≥2天</span></div>
+            <div class="stat"><b>135</b><span>最新信号总数</span></div>
+            <div class="stat red"><b>14</b><span>A级推荐</span></div>
+            <div class="stat"><b>56.9</b><span>平均多因子评分</span></div>
+            <div class="stat"><b>67</b><span>连续A级 ≥2天</span></div>
           </div>
           <div class="chart-box"><canvas id="digestChart" height="200"></canvas></div>
           <a class="cta" href="trends.html">打开完整聚合分析</a>
@@ -316,8 +316,8 @@ footer { margin-top: 34px; color: var(--muted); font-size: 12.5px; text-align: c
   </main>
 <script>
 const digestDates = [];
-const digestTotals = [175, 226, 226, 204, 225, 256, 375, 203, 228, 213, 121, 118, 203, 209, 217, 398, 185, 386, 638, 51, 61, 232, 118];
-const digestA = [15, 27, 27, 23, 23, 20, 12, 14, 9, 8, 7, 2, 3, 13, 8, 30, 23, 6, 15, 4, 4, 11, 13];
+const digestTotals = [175, 226, 226, 204, 225, 256, 375, 203, 228, 213, 121, 118, 203, 209, 217, 398, 185, 386, 638, 51, 61, 232, 135];
+const digestA = [15, 27, 27, 23, 23, 20, 12, 14, 9, 8, 7, 2, 3, 13, 8, 30, 23, 6, 15, 4, 4, 11, 14];
 const dark = window.matchMedia('(prefers-color-scheme: dark)').matches;
 Chart.defaults.font.family = getComputedStyle(document.body).fontFamily;
 Chart.defaults.color = dark ? '#a1a1a6' : '#6e6e73';
